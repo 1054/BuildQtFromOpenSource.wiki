@@ -3,20 +3,20 @@
     git clone http://......
 
 
-#### Mod Codes
+#### Mod Files
 
     # do any thing to the files
 
-#### Git Push
+#### Git Push (local-->remote)
 
     git add *
     git status
     git commit -m "add MinGW markdown"
     git push
 
-#### Git Pull
+#### Git Pull (local<--remote)
 
-    git checkout
-    git status 
+    git fetch
+    git checkout 
     git pull
 
