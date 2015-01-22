@@ -27,9 +27,9 @@ Begin with msys shell,
     C:/Software/msys/msys2_shell.bat
 
 
-Do some linux, 
+Do some archlinux, in the msys shell, on win32 PC, 
 
-    pacman -S wget make mingw-w64
+    pacman -S wget make mingw-w64-i686
 
 
 OK, the building environment is done. 
