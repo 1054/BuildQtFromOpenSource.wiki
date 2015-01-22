@@ -1,7 +1,10 @@
-Recommended: 
+Recommended (for Win x86-32):
 
-    For Win x86-32 -- MSYS2 -- http://sourceforge.net/projects/msys2/files/Base/i686/
-    For Win x86-64 -- MSYS2 -- http://sourceforge.net/projects/msys2/files/Base/x86_64/
+MSYS2 -- http://sourceforge.net/projects/msys2/files/Base/i686/
+
+Recommended (for Win x86-64):
+
+MSYS2 -- http://sourceforge.net/projects/msys2/files/Base/x86_64/
 
 
 Backup (please ignore):
