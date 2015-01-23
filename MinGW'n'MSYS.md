@@ -2,13 +2,10 @@ Recommended (for Win x86-32):
 
 MSYS2 -- http://sourceforge.net/projects/msys2/files/Base/i686/
 
-Recommended (for Win x86-64):
-
-MSYS2 -- http://sourceforge.net/projects/msys2/files/Base/x86_64/
-
 
 Backup (please ignore):
 
+    Cygwin    -- https://cygwin.com/
     MinGW     -- http://sourceforge.net/projects/mingw/
     MSYS      -- http://sourceforge.net/projects/msys/
     MinGW-W64 -- http://sourceforge.net/projects/mingw-w64/
@@ -29,7 +26,7 @@ Begin with msys shell,
 
 Do some archlinux, in the msys shell, on win32 PC, 
 
-    pacman -S wget make mingw-w64-i686
+    pacman -S vim tar wget make gcc mingw-w64-i686-gcc mingw-w64-i686-termcap mingw-w64-i686-ncurses mingw-w64-i686-poppler mingw-w64-i686-tcl mingw-w64-i686-headers-git
 
 
 OK, the building environment is done. 
